@@ -4,6 +4,13 @@
 
 ---
 
+## [4.5.2] - 2026-12-01
+
+### Bug Fixes
+- **TypeScript Package Resolution (`TS2694`):** Removed `index.ts` from `"files"` in `package.json` so TypeScript consumers resolving `@samsularifin05/exceljs-next` load `index.d.ts` / `index.d.mts` instead of the legacy `index.ts` file (fixing `Namespace '.../index' has no exported member 'Workbook' / 'Worksheet'`).
+
+---
+
 ## [4.5.1] - 2026-12-01
 
 ### Security & Maintenance

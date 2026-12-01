@@ -4,6 +4,13 @@
 
 ---
 
+## [4.5.1] - 2026-12-01
+
+### Security & Maintenance
+- Restored `tmp@^0.2.7` override in `package.json` (`overrides` & `pnpm.overrides`) and mirrored all security overrides in `pnpm-workspace.yaml` so both `npm audit` and `pnpm audit` report **0 vulnerabilities**.
+
+---
+
 ## [4.5.0] - 2026-11-17
 
 ### Security Fixes (0 Vulnerabilities)
